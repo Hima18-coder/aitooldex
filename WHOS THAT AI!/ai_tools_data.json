@@ -1,0 +1,802 @@
+[
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "ChatGPT",
+    "Founding Company": "OpenAI",
+    "Free or Not": "Freemium",
+    "Link": "https://chatgpt.com",
+    "Prompt Template": "Role: Expert writer using ChatGPT. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Claude",
+    "Founding Company": "Anthropic",
+    "Free or Not": "Freemium",
+    "Link": "https://claude.ai",
+    "Prompt Template": "Role: Expert writer using Claude. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Jasper",
+    "Founding Company": "Jasper",
+    "Free or Not": "Paid",
+    "Link": "https://jasper.ai",
+    "Prompt Template": "Role: Expert writer using Jasper. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Copy.ai",
+    "Founding Company": "Copy.ai",
+    "Free or Not": "Freemium",
+    "Link": "https://copy.ai",
+    "Prompt Template": "Role: Expert writer using Copy.ai. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Writesonic",
+    "Founding Company": "Writesonic",
+    "Free or Not": "Freemium",
+    "Link": "https://writesonic.com",
+    "Prompt Template": "Role: Expert writer using Writesonic. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "QuillBot",
+    "Founding Company": "Learneo",
+    "Free or Not": "Freemium",
+    "Link": "https://quillbot.com",
+    "Prompt Template": "Role: Expert writer using QuillBot. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Grammarly Premium",
+    "Founding Company": "Grammarly",
+    "Free or Not": "Paid",
+    "Link": "https://grammarly.com",
+    "Prompt Template": "Role: Expert writer using Grammarly Premium. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Wordtune",
+    "Founding Company": "AI21 Labs",
+    "Free or Not": "Freemium",
+    "Link": "https://wordtune.com",
+    "Prompt Template": "Role: Expert writer using Wordtune. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Rytr",
+    "Founding Company": "Rytr",
+    "Free or Not": "Freemium",
+    "Link": "https://rytr.me",
+    "Prompt Template": "Role: Expert writer using Rytr. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Writing & Text Generation",
+    "AI Tool": "Sudowrite",
+    "Founding Company": "Sudowrite",
+    "Free or Not": "Paid",
+    "Link": "https://sudowrite.com",
+    "Prompt Template": "Role: Expert writer using Sudowrite. Context: [AUDIENCE, BRAND, GOAL]. Process: analyze audience, draft, refine tone. Output: polished [CONTENT_TYPE] in [TONE], ≤[WORDS] words with CTA."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "GitHub Copilot",
+    "Founding Company": "GitHub",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using GitHub Copilot. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Cursor",
+    "Founding Company": "Anysphere",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Cursor. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Replit Agent",
+    "Founding Company": "Replit",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Replit Agent. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Tabnine",
+    "Founding Company": "Tabnine",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Tabnine. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Codeium",
+    "Founding Company": "Exafunction",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Codeium. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Amazon Q",
+    "Founding Company": "Amazon",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Amazon Q. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Sourcegraph Cody",
+    "Founding Company": "Sourcegraph",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Sourcegraph Cody. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "v0 by Vercel",
+    "Founding Company": "Vercel",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using v0 by Vercel. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Blackbox AI",
+    "Founding Company": "Blackbox",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Blackbox AI. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Coding & Development",
+    "AI Tool": "Ania",
+    "Founding Company": "Ania",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Senior engineer using Ania. Context: [STACK],[FEATURE],[CONSTRAINTS]. Process: plan architecture, code, test. Output: production-ready code, setup steps and comments."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Midjourney",
+    "Founding Company": "Midjourney",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Midjourney with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "DALL-E 3",
+    "Founding Company": "OpenAI",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for DALL-E 3 with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Stable Diffusion XL",
+    "Founding Company": "Stability AI",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Stable Diffusion XL with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Adobe Firefly",
+    "Founding Company": "Adobe",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Adobe Firefly with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Leonardo.ai",
+    "Founding Company": "Leonardo",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Leonardo.ai with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Canva Magic Design",
+    "Founding Company": "Canva",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Canva Magic Design with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Playground AI",
+    "Founding Company": "Playground",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Playground AI with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Photoroom",
+    "Founding Company": "Photoroom",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Photoroom with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "Craiyon",
+    "Founding Company": "Craiyon",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Craiyon with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Image Generation & Art",
+    "AI Tool": "NightCafe Creator",
+    "Founding Company": "NightCafe",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for NightCafe Creator with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Sora",
+    "Founding Company": "OpenAI",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Sora."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Runway Gen-3",
+    "Founding Company": "Runway",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Runway Gen-3."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Luma Dream Machine",
+    "Founding Company": "Luma",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Luma Dream Machine."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Pika 2.0",
+    "Founding Company": "Pika",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Pika 2.0."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "HeyGen",
+    "Founding Company": "HeyGen",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for HeyGen."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Synthesia",
+    "Founding Company": "Synthesia",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Synthesia."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Descript",
+    "Founding Company": "Descript",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Descript."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Kling AI",
+    "Founding Company": "Kuaishou",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Kling AI."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "Kaiber",
+    "Founding Company": "Kaiber",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for Kaiber."
+  },
+  {
+    "Task": "Video Generation & Editing",
+    "AI Tool": "DeepBrain AI",
+    "Founding Company": "DeepBrain",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Creative director. Context: topic=[TOPIC], duration=[TIME]. Process: storyboard scenes and transitions. Output: cinematic prompt optimized for DeepBrain AI."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "ElevenLabs",
+    "Founding Company": "ElevenLabs",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for ElevenLabs specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Murf.ai",
+    "Founding Company": "Murf",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Murf.ai specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Play.ht",
+    "Founding Company": "PlayHT",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Play.ht specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Speechify",
+    "Founding Company": "Speechify",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Speechify specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Resemble AI",
+    "Founding Company": "Resemble",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Resemble AI specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Lovo.ai",
+    "Founding Company": "Lovo",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Lovo.ai specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "WellSaid Labs",
+    "Founding Company": "WellSaid",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for WellSaid Labs specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Bark",
+    "Founding Company": "Suno",
+    "Free or Not": "Open",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Bark specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "Coqui TTS",
+    "Founding Company": "Coqui",
+    "Free or Not": "Open",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Coqui TTS specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Audio & Voice Synthesis",
+    "AI Tool": "VoiceMod",
+    "Founding Company": "Voicemod",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for VoiceMod specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Suno AI",
+    "Founding Company": "Suno",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Suno AI specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Udio",
+    "Founding Company": "Uncharted",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Udio specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Mubert",
+    "Founding Company": "Mubert",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Mubert specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Soundful",
+    "Founding Company": "Soundful",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Soundful specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Beatoven.ai",
+    "Founding Company": "Beatoven",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Beatoven.ai specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "AIVA",
+    "Founding Company": "AIVA",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for AIVA specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Boomy",
+    "Founding Company": "Boomy",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Boomy specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Splash Music",
+    "Founding Company": "Splash",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Splash Music specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "Amper Music",
+    "Founding Company": "Amper",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for Amper Music specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Music & Audio Production",
+    "AI Tool": "LALAL.AI",
+    "Founding Company": "LALAL",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Audio producer. Context: mood=[MOOD], genre=[GENRE]. Process: arrange sound profile. Output: prompt for LALAL.AI specifying voice/instruments, tempo and mastering."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Perplexity AI",
+    "Founding Company": "Perplexity",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Perplexity AI."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Consensus",
+    "Founding Company": "Consensus",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Consensus."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Elicit",
+    "Founding Company": "Ought",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Elicit."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "SciSpace",
+    "Founding Company": "SciSpace",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using SciSpace."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Google NotebookLM",
+    "Founding Company": "Google",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Google NotebookLM."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "ResearchRabbit",
+    "Founding Company": "ResearchRabbit",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using ResearchRabbit."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Connected Papers",
+    "Founding Company": "Connected Papers",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Connected Papers."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Semantic Scholar",
+    "Founding Company": "AI2",
+    "Free or Not": "Free",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Semantic Scholar."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "Scite.ai",
+    "Founding Company": "Scite",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Scite.ai."
+  },
+  {
+    "Task": "Research & Search",
+    "AI Tool": "ChatPDF",
+    "Founding Company": "ChatPDF",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using ChatPDF."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "ChatGPT Advanced Data Analysis",
+    "Founding Company": "OpenAI",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using ChatGPT Advanced Data Analysis."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Julius AI",
+    "Founding Company": "Julius",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Julius AI."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Tableau Pulse",
+    "Founding Company": "Salesforce",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Tableau Pulse."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Microsoft Copilot in Excel",
+    "Founding Company": "Microsoft",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Microsoft Copilot in Excel."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Akkio",
+    "Founding Company": "Akkio",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Akkio."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "MonkeyLearn",
+    "Founding Company": "Medallia",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using MonkeyLearn."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Polymer",
+    "Founding Company": "Polymer",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Polymer."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Obviously AI",
+    "Founding Company": "Obviously",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Obviously AI."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "ChatBA",
+    "Founding Company": "ChatBA",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using ChatBA."
+  },
+  {
+    "Task": "Data & Analytics",
+    "AI Tool": "Kili Technology",
+    "Founding Company": "Kili",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Research analyst. Context: topic=[TOPIC]. Process: gather evidence, compare findings, validate sources. Output: executive summary, insights, citations and recommendations using Kili Technology."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Gamma App",
+    "Founding Company": "Gamma",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Gamma App. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Tome",
+    "Founding Company": "Tome",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Tome. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Notion AI",
+    "Founding Company": "Notion",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Notion AI. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Beautiful.ai",
+    "Founding Company": "Beautiful",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Beautiful.ai. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Otter.ai",
+    "Founding Company": "Otter",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Otter.ai. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Plus AI",
+    "Founding Company": "Plus",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Plus AI. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Motion",
+    "Founding Company": "Motion",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Motion. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "SaneBox",
+    "Founding Company": "SaneBox",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using SaneBox. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "Taskade AI",
+    "Founding Company": "Taskade",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using Taskade AI. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Productivity & Presentations",
+    "AI Tool": "SlidesAI",
+    "Founding Company": "SlidesAI",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Specialist using SlidesAI. Context: [OBJECTIVE]. Process: analyze, iterate and optimize. Output: structured deliverable with actionable next steps."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Figma AI",
+    "Founding Company": "Figma",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Figma AI with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Spline AI",
+    "Founding Company": "Spline",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Spline AI with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Uizard",
+    "Founding Company": "Uizard",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Uizard with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Galileo AI",
+    "Founding Company": "Galileo",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Galileo AI with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Framing AI / Framer",
+    "Founding Company": "Framer",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Framing AI / Framer with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Luma Genie",
+    "Founding Company": "Luma",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Luma Genie with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Meshy",
+    "Founding Company": "Meshy",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Meshy with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Kittl AI",
+    "Founding Company": "Kittl",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Kittl AI with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Looka",
+    "Founding Company": "Looka",
+    "Free or Not": "Paid",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Looka with style, colors, camera and aspect ratio."
+  },
+  {
+    "Task": "Design, UI/UX & 3D",
+    "AI Tool": "Skybox AI",
+    "Founding Company": "Blockade Labs",
+    "Free or Not": "Freemium",
+    "Link": "",
+    "Prompt Template": "Role: Art director. Context: brand=[BRAND], audience=[AUDIENCE]. Process: ideate composition, lighting and style. Output: high-quality prompt for Skybox AI with style, colors, camera and aspect ratio."
+  }
+]

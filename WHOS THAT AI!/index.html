@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Tooldex — Collectible AI Discovery Platform</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="A collectible AI Tool Discovery Platform inspired by Pokédex interfaces, Nintendo design, and premium product craftsmanship.">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%236366f1'/><circle cx='50' cy='50' r='15' fill='%23ffffff'/></svg>">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+
+  <!-- Three.js Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body class="tooldex-app">
+  <div class="tooldex-container">
+
+    <!-- LEFT PANEL: Discovery & Radar -->
+    <aside class="panel left-panel" id="discovery-panel">
+      <div class="panel-header">
+        <div class="dex-brand">
+          <div class="dex-indicator red-glow"></div>
+          <div class="dex-indicator-small blue-glow"></div>
+          <div class="dex-indicator-small yellow-glow"></div>
+          <h1>AI TOOLDEX</h1>
+        </div>
+        <div class="device-model">MODEL: TDX-2026</div>
+      </div>
+
+      <div class="panel-section radar-section">
+        <div class="radar-container">
+          <div class="radar-sweep"></div>
+          <div class="radar-grid"></div>
+          <div class="radar-center"></div>
+          <div class="radar-ping" id="radar-ping-element"></div>
+          <canvas id="radar-visualizer"></canvas>
+        </div>
+        <div class="scanner-status">
+          <span class="status-dot pulsing"></span>
+          <span class="status-text" id="scanner-text">RADAR: STANDBY</span>
+        </div>
+      </div>
+
+      <div class="panel-section stats-section">
+        <div class="section-title">DISCOVERY METRICS</div>
+        <div class="metric-row">
+          <span class="metric-label">INDEX PROGRESS</span>
+          <span class="metric-value" id="progress-text">0 / 100</span>
+        </div>
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill" id="progress-bar-fill" style="width: 0%"></div>
+        </div>
+        <div class="metric-row">
+          <span class="metric-label">MATCH STRENGTH</span>
+          <span class="metric-value" id="match-strength">--%</span>
+        </div>
+      </div>
+
+      <div class="panel-section filters-section">
+        <div class="section-title">ACTIVE REGIONS (CATEGORIES)</div>
+        <div class="category-filters" id="category-filters-container">
+          <!-- Category buttons generated dynamically -->
+        </div>
+      </div>
+    </aside>
+
+    <!-- CENTER PANEL: main card viewport & search -->
+    <main class="panel center-panel" id="main-viewport">
+      <div class="search-overlay-container">
+        <div class="search-box">
+          <div class="search-icon">🔍</div>
+          <input type="text" id="search-input"
+            placeholder="Query AI Tooldex... (e.g. 'coding helper', 'video generator')" autocomplete="off">
+          <button id="clear-search-btn" class="clear-btn" style="display: none;">×</button>
+        </div>
+      </div>
+
+      <!-- Three.js Canvas Container -->
+      <div class="three-canvas-container" id="canvas-container">
+        <!-- Interactive 3D cards render here -->
+      </div>
+
+      <!-- Card slider control interface overlay -->
+      <div class="viewport-controls">
+        <button class="nav-arrow-btn prev-btn" id="prev-card-btn" aria-label="Previous card">◀</button>
+        <div class="deck-index-display">
+          <span class="current-index" id="current-index-display">00</span>
+          <span class="index-separator">/</span>
+          <span class="total-count" id="total-count-display">00</span>
+        </div>
+        <button class="nav-arrow-btn next-btn" id="next-card-btn" aria-label="Next card">▶</button>
+      </div>
+    </main>
+
+    <!-- RIGHT PANEL: Detailed Profile View -->
+    <aside class="panel right-panel" id="profile-panel">
+      <div class="no-selection-state" id="no-selection-view">
+        <div class="pokedex-pattern"></div>
+        <div class="hint-container">
+          <div class="hint-icon">📂</div>
+          <h3>NO TOOL SELECTED</h3>
+          <p>Search or scan tools in the collection to inspect their Pokédex registry.</p>
+        </div>
+      </div>
+
+      <div class="profile-scroll-container" id="profile-details-view" style="display: none;">
+        <header class="profile-header">
+          <div class="profile-number" id="profile-num">#000</div>
+          <h2 class="profile-name" id="profile-name">Tool Name</h2>
+          <div class="profile-badges">
+            <span class="badge category-badge" id="profile-category">Writing</span>
+            <span class="badge price-badge" id="profile-pricing">Freemium</span>
+          </div>
+        </header>
+
+        <!-- Stats Radar Visual -->
+        <section class="profile-section stats-chart-section">
+          <div class="section-title">BASE STATS</div>
+          <div class="stats-visualization">
+            <canvas id="stat-radar-chart" width="220" height="220"></canvas>
+          </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="profile-section">
+          <div class="section-title">ABOUT</div>
+          <div class="about-grid">
+            <div class="grid-item">
+              <span class="grid-label">FOUNDING COMPANY</span>
+              <span class="grid-value" id="profile-company">OpenAI</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-label">REGISTRY LINK</span>
+              <a href="#" target="_blank" class="grid-value link-value" id="profile-link">Visit Website ↗</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Prompting Guides -->
+        <section class="profile-section">
+          <div class="section-title">PROMPTING GUIDE</div>
+          <div class="prompt-tabs">
+            <div class="tab-buttons">
+              <button class="tab-btn active" data-level="template">TEMPLATE</button>
+              <button class="tab-btn" data-level="beg">BEGINNER</button>
+              <button class="tab-btn" data-level="adv">ADVANCED</button>
+            </div>
+            <div class="tab-content">
+              <div class="prompt-box">
+                <pre id="prompt-template-text">Loading...</pre>
+                <button class="copy-prompt-btn" id="copy-prompt-btn">Copy Prompt</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Trainer Tips -->
+        <section class="profile-section">
+          <div class="section-title">TRAINER TIPS</div>
+          <ul class="tips-list" id="profile-tips">
+            <li>Best Practices: Tip 1</li>
+            <li>Hidden Features: Tip 2</li>
+          </ul>
+        </section>
+
+        <!-- Alternatives -->
+        <section class="profile-section">
+          <div class="section-title">SIMILAR ENTRIES</div>
+          <div class="alternatives-list" id="profile-alternatives">
+            <!-- Alternatives populated dynamically -->
+          </div>
+        </section>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Hidden assets or canvas helpers for texture generation -->
+  <div style="position: absolute; width: 0; height: 0; overflow: hidden; opacity: 0; pointer-events: none;">
+    <canvas id="texture-generator-canvas" width="512" height="720"></canvas>
+  </div>
+
+  <!-- App logic files -->
+  <script src="app.js"></script>
+  <script src="three-cards.js"></script>
+</body>
+
+</html>
